@@ -6,4 +6,5 @@
 
 ## Ids and how to ensure deterministic behavior
 
+## Resolving of EHR id and patients
 
