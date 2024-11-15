@@ -1,8 +1,10 @@
+What needs to be done by the engine, the grammar does not cover. 
+
 ## Resolving of EHR id and patients
 
 ## Dynamic type conversion
 
-## Getting references that where not provided
+## Missing references
 
 ## Links and references 
 
