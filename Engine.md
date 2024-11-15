@@ -1,3 +1,5 @@
+## Resolving of EHR id and patients
+
 ## Dynamic type conversion
 
 ## Links and references 
@@ -6,5 +8,5 @@
 
 ## Ids and how to ensure deterministic behavior
 
-## Resolving of EHR id and patients
+
 
