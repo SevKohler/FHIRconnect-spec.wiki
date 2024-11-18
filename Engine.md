@@ -1,4 +1,4 @@
-What needs to be done by the engine, the grammar does not cover. 
+What needs to be done by the engine, the grammar implies.
 ## Validation
 
 ## Resolving of EHR id and patients
