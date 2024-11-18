@@ -8,6 +8,7 @@ What needs to be done by the engine, the grammar does not cover.
 ## Missing references
 
 ## Links and references 
+https://specifications.openehr.org/releases/RM/latest/common.html#_locatable_class
 
 ## Circular dependencies and duplicated conversions
 table should also list ehr object links. 
