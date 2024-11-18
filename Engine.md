@@ -14,6 +14,7 @@ What needs to be done by the engine, the grammar does not cover.
 ## Ids and how to ensure deterministic behavior
 
 ## Mapping planer
+e.g. if specimen is contained as identifier and specimen cluster is in the same composition execute specimen cluster first for the mapping. 
 
 
 
