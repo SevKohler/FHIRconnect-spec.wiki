@@ -10,6 +10,7 @@ What needs to be done by the engine, the grammar does not cover.
 ## Links and references 
 
 ## Circular dependencies and duplicated conversions
+table should also list ehr object links. 
 
 ## Ids and how to ensure deterministic behavior
 
