@@ -35,3 +35,5 @@ e.g.
 ```
 
 These can be a list of diagnoses therefore iterate this mapping for each of the elements
+## context mappings
+each context mapping has its own imports, so its not mixed !
