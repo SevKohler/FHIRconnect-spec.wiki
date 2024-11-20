@@ -5,3 +5,34 @@ always start the mapping with the mother element that can be iterated if its 0..
 ## Cardinalities and repeating elements 
 
 ## Links and references
+
+
+Path parts are like iterations 
+```YAML  - name: "diagnose"`
+    `extension: "add"`
+    `with:`
+      `fhir: "$resourcePath.diagnosis"`
+      `openEHR: "$reference"`
+      `type: "NONE"`
+      `followedBy:`
+        `mapping:`
+        `- name: "referencedDiagnose" # condition reference`
+          `with:`
+            `fhir: "condition"`
+            `openEHR: "$reference"`
+          `reference:`
+            `resourceType: "Condition"`
+            `mappings:`
+              `- name: "referencedDiagnose"`
+                `with:`
+                  `fhir: "$fhirRoot"`
+                  `openehr: "$archetypePath/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/links"`
+                  `type: "REFERENCED_MAPPING"`
+                  `openehrLink:`
+                    `meaning: "link to the diagnosis composition"`
+                    `type: "diagnose"`
+        `- name: "archetype" # use fields etc. CANT reuse cluster mappings since this is not a clear condition to problem dia mapping`
+          `with:`
+            `fhir: "diagnosis.condition.code"`
+            `openEHR: "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]"
+```
