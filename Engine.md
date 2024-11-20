@@ -19,6 +19,7 @@ not only composition
 ## Mapping planer
 e.g. if specimen is contained as identifier and specimen cluster is in the same composition execute specimen cluster first for the mapping. 
 
-
+## mapping fields that are not part of the template
+Engine should not execute mappings that are not required by the template/kick them out. 
 
 
