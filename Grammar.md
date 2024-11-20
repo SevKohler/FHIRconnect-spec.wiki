@@ -2,6 +2,9 @@
 
 always start the mapping with the mother element that can be iterated if its 0..* pointing to the corresponding openEHR 0..* !
 
+## model context and extensions
+extension: inclusive, exclusice
+
 ## Cardinalities and repeating elements 
 
 ## Links and references
