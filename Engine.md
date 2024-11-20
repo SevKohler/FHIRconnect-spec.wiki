@@ -25,11 +25,14 @@ Engine should not execute mappings that are not required by the template/kick th
 ## cardinalities
 When openEHR 0..* and FHIR 0..* the corresponding iteration is to be done. 
 e.g.
-`  - name: "diagnose"`
+```YAML
+  - name: "diagnose"`
     `with:`
       `fhir: "$resourcePath.diagnosis"`
       `openEHR: "$reference"`
       `type: "NONE"
+
 ....
-`
+```
+
 These can be a list of diagnoses therefore iterate this mapping for each of the elements
