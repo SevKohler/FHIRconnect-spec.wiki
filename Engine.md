@@ -22,4 +22,5 @@ e.g. if specimen is contained as identifier and specimen cluster is in the same 
 ## mapping fields that are not part of the template
 Engine should not execute mappings that are not required by the template/kick them out. 
 
-
+## cardinalities
+When openEHR 0..* and FHIR 0..* the corresponding iteration is to be done. 
