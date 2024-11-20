@@ -2,6 +2,8 @@
 
 always start the mapping with the mother element that can be iterated if its 0..* pointing to the corresponding openEHR 0..* !
 
+FHIR has no composition equivalent so you always start at one profile and work from thereon. 
+
 ## model context and extensions
 extension: inclusive, exclusive
 
