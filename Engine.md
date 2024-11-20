@@ -31,7 +31,6 @@ e.g.
       `fhir: "$resourcePath.diagnosis"`
       `openEHR: "$reference"`
       `type: "NONE"
-
 ....
 ```
 
