@@ -13,7 +13,7 @@ https://specifications.openehr.org/releases/RM/latest/common.html#_locatable_cla
 ## Circular dependencies and duplicated conversions
 table should also list ehr object links. 
 not only composition
-
+Advisable to stop at depth of 3 ?!
 ## Ids and how to ensure deterministic behavior
 
 ## Mapping planer
