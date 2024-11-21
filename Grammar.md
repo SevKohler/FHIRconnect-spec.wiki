@@ -43,3 +43,8 @@ Path parts are like iterations
             fhir: "diagnosis.condition.code"
             openEHR: "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]"
 ```
+
+## naming conventions
+File names model = archetype
+extension 
+context with .context
