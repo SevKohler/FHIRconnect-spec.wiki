@@ -48,3 +48,6 @@ Path parts are like iterations
 File names model = archetype
 extension 
 context with .context
+
+
+effective to time -> period start will be taken if its not specifically .end used. 
