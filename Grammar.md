@@ -5,6 +5,10 @@ always start the mapping with the mother element that can be iterated if its 0..
 FHIR has no composition equivalent so you always start at one profile and work from thereon. 
 Which one and how to define ? 
 
+DV_IDENTIFIER:
+type, type
+system + ¨::¨ + value, value 
+assigner, assigner
 ## model context and extensions
 extension: inclusive, exclusive
 
