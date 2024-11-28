@@ -80,3 +80,7 @@ context with .context
 
 
 effective to time -> period start will be taken if its not specifically .end used. 
+
+
+## Context start time
+composition/context/start_time will be set with mapping time if nothing is provided
