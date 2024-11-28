@@ -29,11 +29,13 @@ extension: inclusive, exclusive
 
   - name: "asserter"
     with:
-      fhir: "$resourcePath.recorder"
+      fhir: "$resourcePath.asserter"
       openehr: "$composition/context/participations" # map reference to recorder
+    participationsFunction: "asserter" # participations_mode this one has to be done in the mapping and cannot be mapped automatically.
       #https://specifications.openehr.org/releases/RM/Release-1.1.0/common.html#_participation_class
       # rest is similar to composer take Reference check if its not patient if not map identifier list to identifier list + add fhir resource
       # type for the back mapping of the DV_IDENTIFIER is FHIRResource
+
 ```
 Add how this is mapped 
 ## Pathing
