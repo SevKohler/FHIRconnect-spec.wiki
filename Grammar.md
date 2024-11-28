@@ -84,4 +84,6 @@ effective to time -> period start will be taken if its not specifically .end use
 
 ## COMPOSITION COMPOSER and EVENT_CONTEXT
 composition/context/start_time will be set with mapping time if nothing is provided
+after that entry level
+then items
 If composer is not set leave it empty, if not possible set FHIRconnect
