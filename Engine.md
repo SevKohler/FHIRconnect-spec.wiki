@@ -43,3 +43,7 @@ E.g. mappings from a 0..* dosage that contains a route into the openEHR route wh
 Field is added for each cluster again and again. 
 if its 0..* append, if its 0..1 overwrite. 
 Mapping to List in openEHR should always append to list e.g. /links. 
+
+
+## Standard mappings for resources times to ctx-startTime and ctx-endtime if not speicified:
+Condition 
