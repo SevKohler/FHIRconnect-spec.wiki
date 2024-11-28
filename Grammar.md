@@ -15,6 +15,11 @@ extension: inclusive, exclusive
 
 camelcase, _, hierarchy mappings, composition mappings, then the rest. 
 
+
+File names model = archetype
+extension 
+context with .context
+
 ## Cardinalities and repeating elements 
 
 ## Links and references
@@ -72,11 +77,6 @@ Path parts are like iterations
             fhir: "diagnosis.condition.code"
             openEHR: "/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0002]"
 ```
-
-## naming conventions
-File names model = archetype
-extension 
-context with .context
 
 
 effective to time -> period start will be taken if its not specifically .end used. 
