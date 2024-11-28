@@ -87,3 +87,4 @@ composition/context/start_time will be set with mapping time if nothing is provi
 after that entry level
 then items
 If composer is not set leave it empty, if not possible set FHIRconnect
+If subject is not speicifed party_self
