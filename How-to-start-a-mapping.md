@@ -4,3 +4,4 @@
 4. introduce extension for fhir extensions
 5. start with composition and entry level mappings
 6. the rest. 
+7. decide from where you want to map composer etc. 
