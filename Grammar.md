@@ -11,6 +11,9 @@ system + ¨::¨ + value, value
 assigner, assigner
 ## model context and extensions
 extension: inclusive, exclusive
+## Style guide:
+
+camelcase, _, hierarchy mappings, composition mappings, then the rest. 
 
 ## Cardinalities and repeating elements 
 
