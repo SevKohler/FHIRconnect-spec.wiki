@@ -42,3 +42,4 @@ each context mapping has its own imports, so its not mixed when cross referencin
 E.g. mappings from a 0..* dosage that contains a route into the openEHR route which is 0..n.
 Field is added for each cluster again and again. 
 if its 0..* append, if its 0..1 overwrite. 
+Mapping to List in openEHR should always append to list. 
