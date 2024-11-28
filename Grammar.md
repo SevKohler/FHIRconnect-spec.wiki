@@ -35,6 +35,7 @@ extension: inclusive, exclusive
       # rest is similar to composer take Reference check if its not patient if not map identifier list to identifier list + add fhir resource
       # type for the back mapping of the DV_IDENTIFIER is FHIRResource
 ```
+Add how this is mapped 
 ## Pathing
 Path parts are like iterations 
 ```YAML
