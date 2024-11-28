@@ -16,6 +16,25 @@ extension: inclusive, exclusive
 
 ## Links and references
 
+## Demographics
+```YAML
+  - name: "partyIdentifiedComposer"
+    with:
+      fhir: "$resourcePath.recorder"
+      openehr: "$composition/composer" # map PARTY_IDENTIFIED, if ResourceType is PATIENT map PARTY_SELF.
+      # Id is here the Patient/a1-23-213-21 so it can be easily re-tracked, please use internal ID.
+      # also provide the identifier on top since its a list !
+      # so 1x identifier + 1x resource id FHIR
+      # type for the back mapping of the DV_IDENTIFIER is FHIRResource !
+
+  - name: "asserter"
+    with:
+      fhir: "$resourcePath.recorder"
+      openehr: "$composition/context/participations" # map reference to recorder
+      #https://specifications.openehr.org/releases/RM/Release-1.1.0/common.html#_participation_class
+      # rest is similar to composer take Reference check if its not patient if not map identifier list to identifier list + add fhir resource
+      # type for the back mapping of the DV_IDENTIFIER is FHIRResource
+```
 ## Pathing
 Path parts are like iterations 
 ```YAML
