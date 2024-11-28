@@ -82,5 +82,6 @@ Path parts are like iterations
 effective to time -> period start will be taken if its not specifically .end used. 
 
 
-## Context start time
+## COMPOSITION COMPOSER and EVENT_CONTEXT
 composition/context/start_time will be set with mapping time if nothing is provided
+If composer is not set leave it empty, if not possible set FHIRconnect
