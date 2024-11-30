@@ -9,6 +9,10 @@ DV_IDENTIFIER:
 type, type
 system + ¨::¨ + value, value 
 assigner, assigner
+
+Condition is always on the input NOT on the OUTPUT !
+That is super important! 
+
 ## model context and extensions
 extension: inclusive, exclusive
 ## Style guide:
