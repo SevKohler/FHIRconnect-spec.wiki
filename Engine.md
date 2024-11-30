@@ -44,3 +44,6 @@ Field is added for each cluster again and again.
 if its 0..* append, if its 0..1 overwrite. 
 Mapping to List in openEHR should always append to list e.g. /links. 
 
+## mappings and multiple codings
+codeable concept transform use term mappings
+vice versa
