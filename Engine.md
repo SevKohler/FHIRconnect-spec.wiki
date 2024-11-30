@@ -9,6 +9,7 @@ What needs to be done by the engine, the grammar implies.
 
 ## Links and references 
 https://specifications.openehr.org/releases/RM/latest/common.html#_locatable_class
+
 Automatically add links to identifier for assigner to convert it back ?
 Otherwise this should pinpoint to demopgrahics server. 
 
