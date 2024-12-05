@@ -1,5 +1,9 @@
 # Basic grammar
+Mappings are organized in three type of files. 
+The model mapping, which is the vanilla mapping describing the transformation between an archetype and a un-profiled resource. 
+This is the most basic form of mapping that is to be shared and maintained by the communities. 
 
+![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 ## Model mappings
 
 ## Extensions 
@@ -7,7 +11,6 @@
 ## Context
 
 
-![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
 
 
