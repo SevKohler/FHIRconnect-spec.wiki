@@ -10,7 +10,18 @@ This is the most basic form of mapping that is to be shared and maintained by th
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
 ## The header
-
+```YAML
+engine: FHIRConnect/v0.0.1
+type: model
+metadata:
+  name: ACTION.informed_consent.v0
+  version: 0.0.1a # version of this particular mapping
+spec: # schema specific to the FHIRConnect v0.0.1 engine
+  system: FHIR
+  version: R4
+  openEhrConfig:
+    archetype: ACTION.informed_consent.v0
+```
 
 ## Extensions 
 
