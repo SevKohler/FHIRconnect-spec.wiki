@@ -6,6 +6,7 @@
 
 ## Context
 
+https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png
 
 
 always start the mapping with the mother element that can be iterated if its 0..* pointing to the corresponding openEHR 0..* !
