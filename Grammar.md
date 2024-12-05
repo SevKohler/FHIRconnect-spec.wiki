@@ -9,7 +9,8 @@ This is the most basic form of mapping that is to be shared and maintained by th
 
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
-#
+## The header
+
 
 ## Extensions 
 
