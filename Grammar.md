@@ -57,6 +57,7 @@ Names of model mappings always start with the type of openEHR class (e.g. EVALUA
 
 e.g.:
 CLUSTER.medication.v2 (this mapps medication-to-medication)
+
 CLUSTER.medication.v2**.substance-to-medication**
 
 This allows to separately call this archetype mappings for different use cases. 
