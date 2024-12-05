@@ -57,7 +57,7 @@ Names of model mappings always start with the type of openEHR class (e.g. EVALUA
 
 * CLUSTER.medication.v2 (this mapps medication-to-medication)
 
-* CLUSTER.medication.v2**.substance-to-medication**
+* CLUSTER.medication.v2.substance-to-medication (this does not map a FHIR medication but an FHIR substance, to differ between both model mappings the string has to be added to the end)
 
 This allows to separately call this archetype mappings for different use cases. 
 The initial one created always stays as `CLUSTER.medication.v2` and is to be seen as the default. All future mappings created that also map to medication but from another FHIR input have to add a string to their name as described above. 
