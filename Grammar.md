@@ -67,6 +67,61 @@ For extension and context mapping names, there is no specific style guide since 
 
 ## Context
 
+### Paths
+
+Pointing to source and result attributes happens with *paths*.
+On the root level of a Model Mapping, paths are preceded with a context variable like `$fhirResource` and `$openEhrArchetype`.
+Paths are always terminated with the node *before* the actual data type attribute,
+i.e. pointing to the `DV_QUANTITY` container, rather than the `magnitude` attribute.
+
+The following paths are defined in
+- openEHR: Custom path, derived by simplifying the FLAT format and using the common separator (`.`)
+  - Example: `"$openEhrArchetype.blood_pressure.any_event.systolic"`
+- FHIR: Simple [FHIRPath](https://hl7.org/fhirpath/#path-selection) compatible selection paths
+  - Example: `"$fhirResource.component.value"`
+
+openEHR paths omit cardinality information to simplify the mapping data.
+For instance, the following valid FLAT path `xyz.blood_pressure/any_event:0/systolic|magnitude`
+will be simplified to `xyz.blood_pressure.any_event.systolic`.
+This simplification makes use of having the modeling information (in form of Templates) available at runtime.
+(Additionally, this example makes use of Data Type simplification, as explained in [Data Types](#data-types)).
+
+The path element separator is always a single, simple `.`.
+
+### Variables
+
+Modeling variables/references are required to create reusable paths:
+
+| Variable            | Description                                                                              |
+|---------------------|------------------------------------------------------------------------------------------|
+| `$fhirResource`     | FHIR object at root, if Resource                                                         |
+| `$fhirRoot`         | FHIR object at root, if no Resource                                                      |
+| `$openEhrArchetype` | openEHR placeholder marking the beginning of the context's Archetype                     |
+| `$reference`        | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) |
+
+It is also possible to ask the implementation to provide further information from the execution context.
+Here, the openEHR execution environment - with `$openEhrContext` as root and available with each of the following attached after a separator:
+
+| openEHR Context | Description                 |
+|-----------------|-----------------------------|
+| `$ehr`          | EHR ID of request's context |
+
+Context variables are meant to be of primitive type only, i.e. natively transformable to String, to avoid cross-type compatibility problems.
+Additionally, due to overlapping data types (see [Data Types](#data-types)), context variables can only have non-overlapping types. Because they have no openEHR modeling information to infer the specific type from.
+
+Future versions of this spec could reflect support for further data like: language, committer, subject and so on.
+
+Terminologies and coding systems can be referenced by:
+
+| System | Identifier |
+|--------|------------|
+| SNOMED | `$snomed`  |
+| LOINC  | `$loinc`   |
+
+Currently, no algorithmic difference is made by this choice. This information aids the authoring of the mappings only, as of now.
+This will be needed for the advanced terminology support though (see [Future Work](#future-work)).
+
+
 
 
 
