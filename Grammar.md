@@ -55,7 +55,7 @@ spec:
 Naming conventions are here to following:
 Names of model mappings always start with the type of openEHR class (e.g. EVALUATION) and the full name and version. Sometimes it happens that two resources can be transformed into one archetype, in this case the name of the mapping is to be extended with what fhir type to what openEHR archetype 
 
-* CLUSTER.medication.v2 (this mapps medication-to-medication)
+* CLUSTER.medication.v2 (this maps medication-to-medication)
 
 * CLUSTER.medication.v2.substance-to-medication (this does not map a FHIR medication but an FHIR substance, to differ between both model mappings the string has to be added to the end)
 
