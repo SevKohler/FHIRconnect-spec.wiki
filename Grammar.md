@@ -2,18 +2,6 @@
 Mappings are organized in three type of files. 
 The **model mapping**, which is the vanilla mapping describing the transformation between an archetype and a un-profiled resource. 
 This is the most basic form of mapping that is to be shared and maintained by the communities. 
-```YAML
-engine: FHIRConnect/v0.0.1
-_**type: model**_
-metadata:
-  name: ACTION.informed_consent.v0
-  version: 0.0.1a # version of this particular mapping
-spec: # schema specific to the FHIRConnect v0.0.1 engine
-  system: FHIR
-  version: R4
-  openEhrConfig:
-    archetype: ACTION.informed_consent.v0
-```
 
 **Extension mappings** are used to extend model mappings by adding, overwriting or appending mapping logic to the vanilla model mappings. This is required to map between templates and profiles. The model mappings act like a sustainable set of base mappings that can be extended for a given scope. Extension mappings act similar to a String Builder. 
 
