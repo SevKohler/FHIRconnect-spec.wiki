@@ -11,7 +11,8 @@ This is the most basic form of mapping that is to be shared and maintained by th
 
 ## The header
 The header is contained in each FHIRconnect mapping file. It is standardized for both FHIRconnect and [OMOCL](https://github.com/SevKohler/OMOCL). 
-The engine defines which 
+
+An example of a model mapping header:
 
 ```YAML
 engine: FHIRConnect/v0.0.1 # what grammar and version is used in this file
@@ -24,8 +25,31 @@ spec:
   version: R4 # which version of FHIR is mapped
   openEhrConfig: 
     archetype: openEHR-EHR-EVALUATION.problem_diagnosis.v1 # what openEHR archetype is mapped in this model mapping
+```
 
+An example of a extension mapping header:
+```YAML
+type: extension
+metadata:
+  name:  KDS_lebensphase.v0
+  version: 0.0.1a
+spec: 
+  system: FHIR
+  version: R4
+  extension: 
+    extend: CLUSTER.lebensphase.v0 # the name of the model mapping that is to be extended
+```
 
+Example of a context mapping header:
+```YAML
+engine: FHIRConnect/v0.0.1
+type: context
+metadata:
+  name:  KDS_diagnose.context
+  version: 0.0.1a
+spec: 
+  system: FHIR
+  version: R4
 ```
 
 ## Extensions 
