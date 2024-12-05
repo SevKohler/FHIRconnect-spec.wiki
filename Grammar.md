@@ -3,7 +3,7 @@ Mappings are organized in three type of files.
 The **model mapping**, which is the vanilla mapping describing the transformation between an archetype and a un-profiled resource. 
 This is the most basic form of mapping that is to be shared and maintained by the communities. 
 
-**Extension mappings** are used to extend model mappings by adding, overwriting or appending mappings to the vanilla files, to map between templates and profiles. They act as a String builder altering the model mappings. This provides users with the possibility to specialize the model mappings to fit the scope of the template and profile. 
+**Extension mappings** are used to extend model mappings by adding, overwriting or appending mapping logic to the vanilla model mappings. This is required to map between templates and profiles. The model mappings act like a sustainable set of base mappings that can be extended for a given scope. Extension mappings act similar to a String Builder. 
 
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
