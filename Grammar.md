@@ -10,13 +10,16 @@ This is the most basic form of mapping that is to be shared and maintained by th
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
 ## The header
+The header is contained in each FHIRconnect mapping file. It is standardized for both FHIRconnect and [OMOCL](https://github.com/SevKohler/OMOCL). 
+The engine defines which 
+
 ```YAML
-engine: FHIRConnect/v0.0.1
-type: model
+engine: FHIRConnect/v0.0.1 # what grammar and version 
+type: model # which mapping file type
 metadata:
-  name: ACTION.informed_consent.v0
+  name: ACTION.informed_consent.v0 # the name of this mapping file
   version: 0.0.1a # version of this particular mapping
-spec: # schema specific to the FHIRConnect v0.0.1 engine
+spec: # schema specific to FHIRConnect 
   system: FHIR
   version: R4
   openEhrConfig:
