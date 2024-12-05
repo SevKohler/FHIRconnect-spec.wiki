@@ -6,3 +6,5 @@ Specification index:
 2. [Engine](https://github.com/SevKohler/FHIRconnect/wiki/Engine), what are the tasks abstracted from the grammar an FHIRconnect engine has to do
 
 3. 
+
+4. [How to start a mapping](https://github.com/SevKohler/FHIRconnect/wiki/How-to-start-a-mapping)
