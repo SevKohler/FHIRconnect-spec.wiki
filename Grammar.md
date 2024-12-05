@@ -7,7 +7,7 @@
 ## Context
 
 
-![Alt text here](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.pngg)
+![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
 
 
