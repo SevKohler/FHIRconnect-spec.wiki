@@ -5,6 +5,6 @@ Specification index:
 
 2. [Engine](https://github.com/SevKohler/FHIRconnect/wiki/Engine), what are the tasks abstracted from the grammar an FHIRconnect engine has to do
 
-3. [Limitations](https://github.com/SevKohler/FHIRconnect/wiki/Limitations)
+3. [Limitations](https://github.com/SevKohler/FHIRconnect/wiki/Limitations), what are the limitations of FHIRconnect
 
-4. [How to start a mapping](https://github.com/SevKohler/FHIRconnect/wiki/How-to-start-a-mapping)
+4. [How to start a mapping](https://github.com/SevKohler/FHIRconnect/wiki/How-to-start-a-mapping), what is the best way to start
