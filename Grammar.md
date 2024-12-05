@@ -1,4 +1,4 @@
-# Basic grammar
+# 1 Basic grammar
 Mappings are organized in three type of files. 
 The **model mapping**, which is the vanilla mapping describing the transformation between an archetype and a un-profiled resource. 
 This is the most basic form of mapping that is to be shared and maintained by the communities. 
@@ -62,12 +62,8 @@ Names of model mappings always start with the type of openEHR class (e.g. EVALUA
 This allows to separately call this archetype mappings for different use cases. 
 The initial one created always stays as `CLUSTER.medication.v2` and is to be seen as the default. All future mappings created that also map to medication but from another FHIR input have to add a string to their name as described above. 
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
- 
-## Extensions 
 
-## Context
-
-### Paths
+## 2 Paths
 
 Pointing to source and result attributes happens with *paths*.
 On the root level of a Model Mapping, paths are preceded with a context variable like `$fhirResource` and `$openEhrArchetype`.
