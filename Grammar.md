@@ -66,7 +66,7 @@ For extension and context mapping names, there is no specific style guide since 
 ## 2 Paths
 
 Pointing to source and result attributes happens with *paths*.
-On the root level of a Model Mapping, paths are preceded with a context variable like `$fhirResource` and `$openEhrArchetype`.
+On the root level of a Model Mapping, paths are preceded with a context variable like `$resource` and `$archetype`.
 Paths are always terminated with the node *before* the actual data type attribute,
 i.e. pointing to the `DV_QUANTITY` container, rather than the `magnitude` attribute.
 
