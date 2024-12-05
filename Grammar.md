@@ -1,5 +1,5 @@
 ## Basic grammar
-The grammar is a derivative of YAML and based on the draft of Betters [FHIRconnect](https://github.com/better-care). It is used to bidirectionally map openEHR and FHIR. 
+The grammar is a derivative of YAML and based on the draft of Betters [FHIRconnect](https://github.com/better-care). It is used to bidirectionally map openEHR and FHIR. The aim is to create a mapping language the communities can use to transform from and to the standards. Apart from the transformation the specification should also deal as a documentation of how these things are to be mapped. So even if vendors do not implement FHIRconnect, they have a documentation of how this is to be converted. This is especially important to maintain a consistency between transforming both standards throughout institutions. 
 
 always start the mapping with the mother element that can be iterated if its 0..* pointing to the corresponding openEHR 0..* !
 
