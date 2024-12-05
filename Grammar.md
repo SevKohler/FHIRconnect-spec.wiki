@@ -4,7 +4,7 @@ The model mapping, which is the vanilla mapping describing the transformation be
 This is the most basic form of mapping that is to be shared and maintained by the communities. 
 
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
-## Model mappings
+#
 
 ## Extensions 
 
