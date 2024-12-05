@@ -14,16 +14,18 @@ The header is contained in each FHIRconnect mapping file. It is standardized for
 The engine defines which 
 
 ```YAML
-engine: FHIRConnect/v0.0.1 # what grammar and version 
-type: model # which mapping file type
+engine: FHIRConnect/v0.0.1 # what grammar and version is used in this file
+type: model # the type of mapping: model, extension or context
 metadata:
-  name: ACTION.informed_consent.v0 # the name of this mapping file
-  version: 0.0.1a # version of this particular mapping
-spec: # schema specific to FHIRConnect 
-  system: FHIR
-  version: R4
-  openEhrConfig:
-    archetype: ACTION.informed_consent.v0
+  name: EVALUATION.problem_diagnosis.v1 #the name of the mapping 
+  version: 0.0.1a # the version of the mapping for maintainment
+spec:  
+  system: FHIR # What is mapped
+  version: R4 # which version of FHIR is mapped
+  openEhrConfig: 
+    archetype: openEHR-EHR-EVALUATION.problem_diagnosis.v1 # what openEHR archetype is mapped in this model mapping
+
+
 ```
 
 ## Extensions 
