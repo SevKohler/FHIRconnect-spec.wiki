@@ -5,6 +5,8 @@ This is the most basic form of mapping that is to be shared and maintained by th
 
 **Extension mappings** are used to extend model mappings by adding, overwriting or appending mapping logic to the vanilla model mappings. This is required to map between templates and profiles. The model mappings act like a sustainable set of base mappings that can be extended for a given scope. Extension mappings act similar to a String Builder. 
 
+**Context mappings** define the import of model mappings and extension mappings, what profile is transformed to which template and with what mapping file to start. 
+
 ![](https://github.com/SevKohler/FHIRconnect/blob/main/graphics/FileStructure.drawio.png)
 
 #
