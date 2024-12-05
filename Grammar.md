@@ -53,11 +53,15 @@ spec:
 ```
 
 Naming conventions are here to following:
-Names of model mappings always start with the type of openEHR class (e.g. EVALUATION) and the full name and version. Sometimes it happens that two resources can be transformed into one archetype, in this case the name of the mapping is to be extended with what fhir type to what openEHR archetype e.g.:
+Names of model mappings always start with the type of openEHR class (e.g. EVALUATION) and the full name and version. Sometimes it happens that two resources can be transformed into one archetype, in this case the name of the mapping is to be extended with what fhir type to what openEHR archetype 
+
+e.g.:
 CLUSTER.medication.v2 (this mapps medication-to-medication)
 CLUSTER.medication.v2**.substance-to-medication**
+
 This allows to separately call this archetype mappings for different use cases. 
 The initial one created always stays as `CLUSTER.medication.v2` and is to be seen as the default. All future mappings created that also map to medication but from another FHIR input have to add a string to their name as described above. 
+For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
  
 ## Extensions 
 
