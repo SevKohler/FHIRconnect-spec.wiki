@@ -91,9 +91,9 @@ Modeling variables/references are required to create reusable paths:
 
 | Variable            | Description                                                                              |
 |---------------------|------------------------------------------------------------------------------------------|
-| `$fhirResource`     | FHIR object at root, if Resource                                                         |
+| `$resource`     | FHIR object at root, if Resource                                                         |
 | `$fhirRoot`         | FHIR object at root, if no Resource                                                      |
-| `$openEhrArchetype` | openEHR placeholder marking the beginning of the context's Archetype                     |
+| `$archetype` | openEHR placeholder marking the beginning of the context's Archetype                     |
 | `$reference`        | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) |
 
 It is also possible to ask the implementation to provide further information from the execution context.
