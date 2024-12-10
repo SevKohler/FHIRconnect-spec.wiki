@@ -64,7 +64,7 @@ The initial one created always stays as `CLUSTER.medication.v2` and is to be see
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
 ## 2 Paths
-## WORK IN PROGRESS:
+** WORK IN PROGRESS:**
 
 Pointing to source and result attributes happens with *paths*.
 On the root level of a Model Mapping, paths are preceded with a context variable like `$resource` and `$archetype`.
