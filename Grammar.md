@@ -89,12 +89,14 @@ The path element separator is always a single, simple `.`.
 
 Modeling variables/references are required to create reusable paths:
 
-| Variable            | Description                                                                              |
-|---------------------|------------------------------------------------------------------------------------------|
-| `$resource`     | FHIR object at root, if Resource                                                         |
-| `$fhirRoot`         | FHIR object at root, if no Resource                                                      |
-| `$archetype` | openEHR placeholder marking the beginning of the context's Archetype                     |
-| `$reference`        | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) |
+| Variable          | Description                                                                              |
+|-------------------|------------------------------------------------------------------------------------------|
+| `$resource`   | FHIR object at root, if Resource                                                         |
+| `$fhirRoot`       | FHIR object at root, if no Resource                                                      |
+| `$archetype`     | openEHR placeholder marking the beginning of the context's Archetype                     |
+| `$fhirRoot`       | openEHR object at root, if no archetype                                                |
+| `$composition`    | path of the composition                                                                  |
+| `$reference`      | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) |
 
 It is also possible to ask the implementation to provide further information from the execution context.
 Here, the openEHR execution environment - with `$openEhrContext` as root and available with each of the following attached after a separator:
