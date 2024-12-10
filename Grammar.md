@@ -96,7 +96,7 @@ Modeling variables/references are required to create reusable paths:
 | `$archetype`     | openEHR placeholder marking the beginning of the context's Archetype                     |
 | `$openehrRoot`       | openEHR object at root, if no archetype                                                |
 | `$composition`    | path of the composition                                                                  |
-| `$reference`      | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) |
+| `$reference`      | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) or a manual mapping |
 
 It is also possible to ask the implementation to provide further information from the execution context.
 Here, the openEHR execution environment - with `$openEhrContext` as root and available with each of the following attached after a separator:
