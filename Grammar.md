@@ -219,3 +219,6 @@ If composer is not set leave it empty, if not possible set FHIRconnect
 If subject is not speicifed party_self
 
 Set start_time, subject and composer automatically in engine
+
+
+## manual mappings mention that people should use fhirConcept maps if possible
