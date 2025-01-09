@@ -222,3 +222,5 @@ Set start_time, subject and composer automatically in engine
 
 
 ## manual mappings mention that people should use fhirConcept maps if possible
+
+## composition layer and why it was not introduced
