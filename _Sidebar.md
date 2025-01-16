@@ -8,4 +8,4 @@
 
 [5. Limitations](https://github.com/SevKohler/FHIRconnect/wiki/Limitations)
 
-[6. Architecture decisions](https://github.com/SevKohler/FHIRconnect/wiki/Limitations)
+[6. Architecture decisions](https://github.com/SevKohler/FHIRconnect/wiki/Architecture-Decisions)
