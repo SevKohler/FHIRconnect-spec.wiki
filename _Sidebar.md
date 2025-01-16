@@ -7,3 +7,5 @@
 [4. How to start a mapping](https://github.com/SevKohler/FHIRconnect/wiki/How-to-start-a-mapping)
 
 [5. Limitations](https://github.com/SevKohler/FHIRconnect/wiki/Limitations)
+
+[6. Architecture decisions](https://github.com/SevKohler/FHIRconnect/wiki/Limitations)
