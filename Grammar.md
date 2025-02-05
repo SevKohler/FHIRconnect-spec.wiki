@@ -67,26 +67,32 @@ The initial one created always stays as `CLUSTER.medication.v2` and is to be see
 We deem the first mapping as the default one, furthermore we want to prevent dependency problems by renaming the file later on. 
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
-## 2 Paths
-In general mappings done in extension and model mappings always act with the idea that we can map two paths in openEHR and FHIR against each other. 
-Pointing to source and result attributes happens with *paths*.
-On the root level of a Model Mapping, paths are preceded with a context variable like `$resource` and `$archetype`.
-Paths are always terminated with the node *before* the actual data type attribute,
-i.e. pointing to the `DV_QUANTITY` container, rather than the `magnitude` attribute.
+## 2 Mapping basics
+In general mappings done in extension and model mappings always act with the idea that we can map two paths in openEHR and FHIR against each other. For this FHIRpath and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
 
-The following paths are defined in
-- openEHR: Custom path, derived by simplifying the FLAT format and using the common separator (`.`)
-  - Example: `"$openEhrArchetype.blood_pressure.any_event.systolic"`
-- FHIR: Simple [FHIRPath](https://hl7.org/fhirpath/#path-selection) compatible selection paths
-  - Example: `"$fhirResource.component.value"`
+In general all mapping files start with the mappings key, which is a list that contains a set of named mappings. 
+```YAML engine: FHIRConnect/v0.0.1
+type: model
+metadata:
+  name: EVALUATION.problem_diagnosis.v1
+  version: 0.0.1a
+spec: 
+  system: FHIR
+  version: R4
+  openEhrConfig:
+    archetype: openEHR-EHR-EVALUATION.problem_diagnosis.v1
+  fhirConfig:
+    structureDefinition: http://hl7.org/fhir/StructureDefinition/Condition
 
-openEHR paths omit cardinality information to simplify the mapping data.
-For instance, the following valid FLAT path `xyz.blood_pressure/any_event:0/systolic|magnitude`
-will be simplified to `xyz.blood_pressure.any_event.systolic`.
-This simplification makes use of having the modeling information (in form of Templates) available at runtime.
-(Additionally, this example makes use of Data Type simplification, as explained in [Data Types](#data-types)).
+mappings:
+  - name: "dateTime"
+    with:
+      fhir: "$resource.onset"
+      openehr: "data[at0001]/items[at0077]"
+```
+In this example we map an fhir path onset on the corresponding openEHR path at0077 (date time of the diagnose onset). The data types of the fields that are mapped are automatically resolved by the engine. In this case it would map an effectiveDateTime into an DV_DATE_TIME.
+If the engine encounters two data types that are not transformable into each other it will not execute the mapping. To find a list which data type is mapped to what see chapter ENGINE/ DATA TYPE MAPPINGS !??!?!
 
-The path element separator is always a single, simple `.`.
 
 ### Variables
 
