@@ -120,20 +120,8 @@ mappings:
       openehr: "$archetype/data[at0001]/items[at0077]"  #"/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0077]" 
 ```
 
-Context variables are meant to be of primitive type only, i.e. natively transformable to String, to avoid cross-type compatibility problems.
-Additionally, due to overlapping data types (see [Data Types](#data-types)), context variables can only have non-overlapping types. Because they have no openEHR modeling information to infer the specific type from.
-
-Future versions of this spec could reflect support for further data like: language, committer, subject and so on.
-
-Terminologies and coding systems can be referenced by:
-
-| System | Identifier |
-|--------|------------|
-| SNOMED | `$snomed`  |
-| LOINC  | `$loinc`   |
-
-Currently, no algorithmic difference is made by this choice. This information aids the authoring of the mappings only, as of now.
-This will be needed for the advanced terminology support though (see [Future Work](#future-work)).
+$composition is used to address elements that are not inside the archetype, but part of the surrounding composition that contains it.
+Typically this is used to map elements like the composer etc. pp. 
 
 
 
