@@ -68,7 +68,7 @@ We deem the first mapping as the default one, furthermore we want to prevent dep
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
 ## 2 Mapping how to they work
-In general mappings always act with the idea that we can map the paths in openEHR and FHIR against each other. For this [FHIRpath](https://build.fhir.org/fhirpath.html) and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
+In general mappings always act with the idea that we can map the paths in openEHR and FHIR against each other. For this [FHIRpath](https://build.fhir.org/fhirpath.html) and [openEHR paths](https://specifications.openehr.org/releases/BASE/latest/architecture_overview.html#_paths_and_locators)are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added to the model in FHIR or openEHR. Sometimes fields are also optional so there is no requirement and can be ignored. 
 
 In general all extension and model mapping files start with the mappings key in their body, which is a list that contains a set of named mappings. 
 ```YAML
@@ -85,7 +85,7 @@ spec:
   fhirConfig:
     structureDefinition: http://hl7.org/fhir/StructureDefinition/Condition
 
-mappings:
+mappings: # starts mappings
   - name: "dateTime" # name of the mapping
     with:
       fhir: "$resource.onset"
@@ -109,20 +109,16 @@ Modeling variables/references are required to create reusable paths:
 | `$composition`    | Path of the root composition                                                                 |
 | `$reference`      | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) or a manual mapping |
 
-$resource and $archetype point to the root of the corresponding model. Both would be resolved as the following:
+$resource and $archetype point to the root of resource or archetype. Both would be resolved as the following:
 
 ```YAML
 ...
 mappings:
   - name: "dateTime" # name of the mapping
     with:
-      fhir: "$resource.onset" #"Condition.onset"
+      fhir: "$resource.onset" # "Condition.onset"
       openehr: "$archetype/data[at0001]/items[at0077]"  #"/content[openEHR-EHR-EVALUATION.problem_diagnosis.v1]/data[at0001]/items[at0077]" 
 ```
-
-It is also possible to ask the implementation to provide further information from the execution context.
-Here, the openEHR execution environment - with `$openEhrContext` as root and available with each of the following attached after a separator:
-
 
 Context variables are meant to be of primitive type only, i.e. natively transformable to String, to avoid cross-type compatibility problems.
 Additionally, due to overlapping data types (see [Data Types](#data-types)), context variables can only have non-overlapping types. Because they have no openEHR modeling information to infer the specific type from.
