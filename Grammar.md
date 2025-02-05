@@ -71,7 +71,8 @@ For extension and context mapping names, there is no specific style guide since 
 In general mappings done in extension and model mappings always act with the idea that we can map two paths in openEHR and FHIR against each other. For this FHIRpath and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
 
 In general all mapping files start with the mappings key, which is a list that contains a set of named mappings. 
-```YAML engine: FHIRConnect/v0.0.1
+```YAML
+engine: FHIRConnect/v0.0.1
 type: model
 metadata:
   name: EVALUATION.problem_diagnosis.v1
