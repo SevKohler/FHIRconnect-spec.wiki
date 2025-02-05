@@ -68,7 +68,7 @@ We deem the first mapping as the default one, furthermore we want to prevent dep
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
 ## 2 Mapping how to they work
-In general mappings always act with the idea that we can map the paths in openEHR and FHIR against each other. For this [FHIRpath](https://build.fhir.org/fhirpath.html) and [openEHR paths](https://specifications.openehr.org/releases/BASE/latest/architecture_overview.html#_paths_and_locators)are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added to the model in FHIR or openEHR. Sometimes fields are also optional so there is no requirement and can be ignored. 
+In general mappings always act with the idea that we can map the paths in openEHR and FHIR against each other. For this [FHIRpath](https://build.fhir.org/fhirpath.html) and [openEHR paths](https://specifications.openehr.org/releases/BASE/latest/architecture_overview.html#_paths_and_locators) are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added to the model in FHIR or openEHR. Sometimes fields are also optional so there is no requirement and can be ignored. 
 
 In general all extension and model mapping files start with the mappings key in their body, which is a list that contains a set of named mappings. 
 ```YAML
@@ -92,7 +92,7 @@ mappings: # starts mappings
       openehr: "$archetype/data[at0001]/items[at0077]" 
 ```
 In this example we map an fhir path onset on the corresponding openEHR path at0077 (date time of the diagnose onset). The data types of the fields that are mapped are automatically resolved by the engine. In this case it would map an effectiveDateTime into an DV_DATE_TIME.
-If the engine encounters two data types that are not transformable into each other it will not execute the mapping. To find a list which data type is mapped to what see chapter ENGINE/ DATA TYPE MAPPINGS !??!?!
+If the engine encounters two data types that are not transformable into each other it will not execute the mapping. To find a list which data type is mapped to what see chapter ENGINE/ DATA TYPE MAPPINGS !??!?!.
 
 To address specific parts of the models variables are used. 
 
