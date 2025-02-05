@@ -15,16 +15,19 @@ The header is contained in each FHIRconnect mapping file. It is standardized for
 An example of a model mapping header:
 
 ```YAML
-engine: FHIRConnect/v0.0.1 # what grammar and version is used in this file
-type: model # the type of mapping: model, extension or context
+
+engine: FHIRConnect/v0.0.1  # what grammar and version is used in this file
+type: model  # the type of mapping: model, extension or context
 metadata:
-  name: EVALUATION.problem_diagnosis.v1 #the name of the mapping 
-  version: 0.0.1a # the version of the mapping for maintainment
-spec:  
-  system: FHIR # What is mapped
-  version: R4 # which version of FHIR is mapped
-  openEhrConfig: 
-    archetype: openEHR-EHR-EVALUATION.problem_diagnosis.v1 # what openEHR archetype is mapped in this model mapping
+  name: ACTION.informed_consent.v0  #the name of the mapping 
+  version: 0.0.1a # version of this particular mapping
+spec: # schema specific to the FHIRConnect v0.0.1 engine
+  system: FHIR  # What is mapped
+  version: R4
+  openEhrConfig:
+    archetype: ACTION.informed_consent.v0 # what openEHR archetype is mapped in this model mapping
+  fhirConfig:
+    structureDefinition: http://hl7.org/fhir/StructureDefinition/Consent # to what FHIR structureDefinition this is mapped
 ```
 
 An example of a extension mapping header:
