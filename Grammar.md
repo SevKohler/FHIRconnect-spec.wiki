@@ -68,9 +68,9 @@ We deem the first mapping as the default one, furthermore we want to prevent dep
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
 ## 2 Mapping how to they work
-In general mappings done in extension and model mappings always act with the idea that we can map two paths in openEHR and FHIR against each other. For this FHIRpath and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
+In general mappings always act with the idea that we can map the paths in openEHR and FHIR against each other. For this FHIRpath and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
 
-In general all mapping files start with the mappings key, which is a list that contains a set of named mappings. 
+In general all extension and model mapping files start with the mappings key in their body, which is a list that contains a set of named mappings. 
 ```YAML
 engine: FHIRConnect/v0.0.1
 type: model
@@ -86,14 +86,15 @@ spec:
     structureDefinition: http://hl7.org/fhir/StructureDefinition/Condition
 
 mappings:
-  - name: "dateTime"
+  - name: "dateTime" # name of the mapping
     with:
       fhir: "$resource.onset"
-      openehr: "data[at0001]/items[at0077]"
+      openehr: "$archetype/data[at0001]/items[at0077]" 
 ```
 In this example we map an fhir path onset on the corresponding openEHR path at0077 (date time of the diagnose onset). The data types of the fields that are mapped are automatically resolved by the engine. In this case it would map an effectiveDateTime into an DV_DATE_TIME.
 If the engine encounters two data types that are not transformable into each other it will not execute the mapping. To find a list which data type is mapped to what see chapter ENGINE/ DATA TYPE MAPPINGS !??!?!
 
+To address specific parts of the models we use variables. 
 
 ### Variables
 
@@ -101,11 +102,11 @@ Modeling variables/references are required to create reusable paths:
 
 | Variable          | Description                                                                              |
 |-------------------|------------------------------------------------------------------------------------------|
-| `$resource`   | FHIR object at root, if Resource                                                         |
-| `$fhirRoot`       | FHIR object at root, if no Resource                                                      |
-| `$archetype`     | openEHR placeholder marking the beginning of the context's Archetype                     |
-| `$openehrRoot`       | openEHR object at root, if no archetype                                                |
-| `$composition`    | path of the composition                                                                  |
+| `$resource`       | Path to the root resource path                                  |
+| `$fhirRoot`       | Points to the parent FHIR path used in the mapping step before                                                              |
+| `$archetype`      | Path to the root archetype path                      |
+| `$openehrRoot`    | Points to the parent openEHR path used in the mapping step before                                                  |
+| `$composition`    | Path of the root composition                                                                 |
 | `$reference`      | Helper to indicate a skipped path, due to a [Reference Mapping](#fhir-reference-mapping) or a manual mapping |
 
 It is also possible to ask the implementation to provide further information from the execution context.
