@@ -67,7 +67,7 @@ The initial one created always stays as `CLUSTER.medication.v2` and is to be see
 We deem the first mapping as the default one, furthermore we want to prevent dependency problems by renaming the file later on. 
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
-## 2 Mapping basics
+## 2 Mapping how to they work
 In general mappings done in extension and model mappings always act with the idea that we can map two paths in openEHR and FHIR against each other. For this FHIRpath and openEHR node paths are used. This is also the biggest limitation of these mappings, if a correlating representation of a path is missing in one of the models it has to be added in either FHIR or openEHR. If the path is optional one can think about leaving it empty. 
 
 In general all mapping files start with the mappings key, which is a list that contains a set of named mappings. 
