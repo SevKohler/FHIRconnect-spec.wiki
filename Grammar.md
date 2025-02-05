@@ -32,15 +32,15 @@ spec: # schema specific to the FHIRConnect v0.0.1 engine
 
 An example of a extension mapping header:
 ```YAML
+engine: FHIRConnect/v0.0.1
 type: extension
 metadata:
-  name:  KDS_lebensphase.v0
-  version: 0.0.1a
-spec: 
+  name:  KDS_anatomical_location
+  version: 0.0.1a # version of this particular mapping
+spec: # schema specific to the FHIRConnect v0.0.1 engine
   system: FHIR
   version: R4
-  extension: 
-    extend: CLUSTER.lebensphase.v0 # the name of the model mapping that is to be extended
+  extends: CLUSTER.anatomical_location.v1 # the name of the model mapping that is to be extended
 ```
 
 Example of a context mapping header:
@@ -55,15 +55,16 @@ spec:
   version: R4
 ```
 
-Naming conventions are here to following:
+Naming conventions are here the following:
 Names of model mappings always start with the type of openEHR class (e.g. EVALUATION) and the full name and version. Sometimes it happens that two resources can be transformed into one archetype, in this case the name of the mapping is to be extended with what fhir type to what openEHR archetype 
 
 * CLUSTER.medication.v2 (this maps medication-to-medication)
 
-* CLUSTER.medication.v2.substance-to-medication (this does not map a FHIR medication but an FHIR substance, to differ between both model mappings the string has to be added to the end)
+* CLUSTER.medication.v2.substance-to-medication (this does not map a FHIR medication but an FHIR substance)
 
 This allows to separately call this archetype mappings for different use cases. 
 The initial one created always stays as `CLUSTER.medication.v2` and is to be seen as the default. All future mappings created that also map to medication but from another FHIR input have to add a string to their name as described above. 
+We deem the first mapping as the default one, furthermore we want to prevent dependency problems by renaming the file later on. 
 For extension and context mapping names, there is no specific style guide since this is a project specific decision users have to take. 
 
 ## 2 Paths
